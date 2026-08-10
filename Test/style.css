@@ -125,10 +125,10 @@ nav ul {
 
 /***** Our pizza ******/
 .pizza-info img {
-   width: 350px;
-   height: 100%;
-   border-radius: 20px;
-   box-shadow: 3px 3px 3px 3px
+   width: 100%;
+   height: 270px;
+   border-radius: 10px;
+   box-shadow: 3px 3px 3px 3px;
 }
 
 .text-pizza {
@@ -139,7 +139,7 @@ nav ul {
    width: 50px;
    height: 50px;
    border: 2px solid black;
-   border-radius: 50px;
+   border-radius: 50%;
    text-align: center;
    padding: 12px;
    float: left;
@@ -148,6 +148,7 @@ nav ul {
 .text-pizza p {
    margin-left: 60px;
    font-size: 15px;
+   padding-top: 14px;
 }
 
 /***** Reference ******/
@@ -215,7 +216,7 @@ nav ul {
 
 /***** Contact form ******/
 .contact-form {
-   width: 700ox;
+   max-width: 700px;
    text-align: center;
 }
 
@@ -257,17 +258,17 @@ nav ul {
 .footer-page {
    background-color: #f69fad;
    color: #fff;
-   padding: 20px 0;
-   margin-top: 20px;
+   margin-top: 30px;
 }
 
 .social {
-   margin-top: 10px;
+   margin: 10px 0;
    text-align: center;
 }
 
 .social p {
    display: inline;
+   margin-right: 20px;
 }
 
 .social p svg {
@@ -279,11 +280,113 @@ nav ul {
    margin: 10px 0;
 }
 
+/***** Responzive ******/
+@media only screen and (max-width: 1150px) {
+   .row {
+      width: 95%;
+   }
+
+   /***** About us ******/
+   .pizza-examples .span-1-of-2 {
+   width: 100%;
+   }
+
+   .pizza-examples .col {
+   margin-left: 0;
+   }
+
+   /***** Gallery ******/
+   .photo-segment {
+      margin: 5px 10px;
+      width: 100%;
+   }
+
+   .photo-segment .col {
+      margin-left: 0;
+   }
+
+   .photo-segment li {
+      width: 100%;
+   }
+
+   /***** Reference ******/
+   .col.span-1-of-3.one-reference {
+      width: 48.5%;
+      margin-left: 1.5%;
+   }
+
+   .one-reference:nth-child(3) {
+      display: none;
+   }
+}
+
+@media only screen and (max-width: 750px) {
+   .row {
+      width: 95%;
+   }
+
+   /***** About us ******/
+   .pizza-examples .span-1-of-2 {
+   width: 100%;
+   }
+
+   .pizza-examples .col {
+   margin-left: 0;
+   }
+
+   /***** Our pizza ******/
+   .pizza-info .span-1-of-2 {
+      width: 100%;
+   }
+
+   .text-pizza p {
+      padding-top: 14px;
+   }
+
+   /***** Gallery ******/
+   .photo-segment {
+      margin: 5px 10px;
+      width: 100%;
+   }
+
+   .photo-segment .col {
+      margin-left: 0;
+   }
+
+   .photo-segment li {
+      width: 100%;
+   }
+
+   /***** Reference ******/
+   .col.span-1-of-3.one-reference {
+      width: 48.5%;
+      margin-left: 1.5%;
+   }
+   
+   /***** Header ******/
+   .header-text {
+      width: 100%;
+      transform: translate(0);
+      left: 0;
+   }
+   .header-text h1 {
+      text-align: center;
+   }
+
+   .btn-full, .btn-empty {
+      display: block;
+      text-align: center;
+      width: 200px;
+      height: 50px;
+      padding-top: 10px;
+   }
+}
+
 /***** Stop floating ******/
 .clearfix {zoom: 1}
 .clearfix:after {
-    content: "";
-    display: table;
+    content: ".";
+    display: block;
     clear: both;
     height: 0;
     visibility: hidden;
