@@ -1,7 +1,7 @@
  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
  }
 
  html {
@@ -11,117 +11,11 @@
  /***** Reusable ******/
  .row {
    margin: 0 auto;
-   width: 1148px;
+   max-width: 1140px;
  }
 
-/***** Header ******/
-header {
-   background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("img/mesym-pizza-6682514_1920.png");
-   background-size: cover; 
-   height: 100vh; 
- }
-
- #logo img{
-   width:75px;
-   position: absolute;
-   top: 2%
- }
-
- .nav-background{
-   position: fixed;
-   width: 100%;
-   height: 70px;
-   background: rgba(0,0,0,0.7) ;
-   z-index: 50;
-   border-bottom: 2px solid #fff;
- }
-
-nav ul {
-   float: right;
-   margin-top: 20px;
-   position: fixed;
-   margin-left: 20%;
-   z-index: 100;
-}
-
- nav ul li {
-   display: inline-block;
-   margin-left: 10px;
- }
-
- nav ul li a {
-   color: #fff;
-   font-size: 35px;
-   text-decoration: none;
- }
-
- nav ul li a:hover,
- nav ul li a:active {
-   transition: border-bottom 1s;
-   border-bottom: 2px solid #e90e32;
- }
-
-  nav ul li a:link,
-  nav ul li a:visited {
-   color: #fff;
-   font-size: 30px;
-   text-decoration: none;
- }
-
- .header-text {
-    position: absolute;
-    top: 50%;
-    left: 45%;
-    transform: translate(-50%);
- }
-
- .header-text h1 {
-    color: #fff;
-    font-size: 40px;
-    text-transform: uppercase;
-    letter-spacing: 2.2px; /* mezera mezi písmeny */
-    word-spacing: 3.5px; /* mezera mezi slovy */
- }
-
- .btn {
-    display: inline-block;
-    color: #fff;
-    border: 1px solid rgb(233 14 50);
-    border-radius: 10px;
-    text-decoration: none;
-    font-size: 20px;
-    padding: 5px 10px;
-    margin: 5px;
-    letter-spacing:1px;
- }
-
- .btn-full:link,
- .btn-full:visited {
-    background-color: #e90e32 ;
- }
-
-.btn-full:hover,
-.btn-full:active {
-   transition: background 0.5s;
-   background: #f69fad;
-}
-
- .btn-empty:link,
- .btn-empty:visited {
-    margin-left: 5px ;
-    background: transparent;
- }
-
-.btn-empty:hover,
-.btn-empty:active {
-   transition: background 0.5s;
-   background: #f69fad;
-}
-
-/***** About us ******/
-.heading-main h2 {
+ .heading-main h2 {
    text-align: center;
-   margin-top: 20px;
 }
 
 .heading-main h2::after{
@@ -132,6 +26,151 @@ nav ul {
    margin: 10px auto;
 }
 
+.empty-space {
+   height: 50px;
+}
+
+/***** Header ******/
+header {
+   background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("img/mesym-pizza-6682514_1920.png");
+   background-position: center;
+   background-size: cover; 
+   height: 100vh; 
+ }
+
+ /***** Navigation *****/
+.nav {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 70px;
+   background-color: rgba(0, 0, 0, 0.8);
+   border-bottom: 2px solid #fff;
+   z-index: 100;
+}
+
+.nav-bar {
+   height: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+
+/***** Logo *****/
+#logo {
+    display: flex;
+    align-items: center;
+}
+
+#logo img {
+    display: block;
+    width: 65px;
+}
+
+/***** Desktop menu *****/
+.nav-menu {
+   display: flex;
+   align-items: center;
+   gap: 25px;
+   list-style: none;
+}
+
+.nav-menu a {
+   position: relative;
+   display: inline-block;
+   color: #fff;
+   font-size: 25px;
+   text-decoration: none;
+}
+
+.nav-menu a::after {
+   content: "";
+   position: absolute;
+   left: 0;
+   bottom: -5px;
+   width: 100%;
+   height: 2px;
+   background-color: #e90e32;
+   transform: scaleX(0);
+   transform-origin: center;
+   transition: transform 0.4s ease;
+}
+
+.nav-menu a:hover::after {
+    transform: scaleX(1);
+}
+
+.nav-menu li {
+    margin: 0;
+}
+
+/***** Hamburger *****/
+.mobile-nav-icon {
+   display: none;
+   background: none;
+   border: none;
+   cursor: pointer;
+}
+
+.mobile-nav-icon img {
+   display: block;
+   width: 32px;
+}
+
+/***** Header text *****/
+ .header-text {
+   position: absolute;
+   top: 50%;
+   left: 45%;
+   transform: translate(-50%, -50%);
+ }
+
+ .header-text h1 {
+   color: #fff;
+   font-size: 40px;
+   text-transform: uppercase;
+   letter-spacing: 2.2px; /* mezera mezi písmeny */
+   word-spacing: 3.5px; /* mezera mezi slovy */
+ }
+   
+   /***** Buttons *****/
+   .btn {
+      display: inline-block;
+      color: #fff;
+      border: 1px solid rgb(233 14 50);
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 20px;
+      padding: 5px 10px;
+      margin: 5px;
+      letter-spacing:1px;
+   }
+
+   .btn-full:link,
+   .btn-full:visited {
+      background-color: #e90e32 ;
+   }
+
+   .btn-full:hover,
+   .btn-full:active {
+      transition: background 0.5s;
+      background: #f69fad;
+   }
+
+   .btn-empty:link,
+   .btn-empty:visited {
+      background: transparent;
+   }
+
+   .btn-empty:hover,
+   .btn-empty:active {
+      transition: background 0.5s;
+      background: #f69fad;
+   }
+
+/***** About us ******/
 .pizza-examples img{
    width: 100%;
    height: 400px;
@@ -296,10 +335,54 @@ nav ul {
    margin: 10px 0;
 }
 
-/***** Responzive ******/
+/***** Responsive - tablet******/
 @media only screen and (max-width: 1150px) {
    .row {
       width: 95%;
+   }
+
+   /***** Navigation *****/
+   .nav-bar {
+      width: 100%;
+      max-width: none;
+      padding: 0 15px;
+    }
+
+    #logo {
+      margin-right: auto;
+    }
+
+    .mobile-nav-icon {
+      display: block;
+      margin-left: auto;
+    }
+
+   .nav-menu {
+      display: none;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 100%;
+      padding: 20px 0;
+      background-color: rgba(0, 0, 0, 0.9);
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+   }
+
+   .nav-menu.active {
+      display: flex;
+      border-radius: 0 0 20px 20px;
+
+   }
+
+   .nav-menu li {
+      display: block;
+      margin: 0;
+   }
+
+   .mobile-nav-icon {
+      display: block;
    }
 
    /***** About us ******/
@@ -336,18 +419,41 @@ nav ul {
    }
 }
 
+/***** Responsive - mobile******/
 @media only screen and (max-width: 750px) {
    .row {
       width: 95%;
    }
 
    /***** About us ******/
+   .header-text {
+      width: 100%;
+      left: 0;
+      transform: translateY(-50%);
+    }
+
+    .header-text h1 {
+      text-align: center;
+      font-size: 32px;
+    }
+
+    .btn-full,
+    .btn-empty {
+      display: block;
+      width: 200px;
+      height: 50px;
+      margin: 10px auto;
+      padding-top: 10px;
+      text-align: center;
+    }
+
+   /***** About us ******/
    .pizza-examples .span-1-of-2 {
-   width: 100%;
+      width: 100%;
    }
 
    .pizza-examples .col {
-   margin-left: 0;
+      margin-left: 0;
    }
 
    /***** Our pizza ******/
@@ -401,9 +507,9 @@ nav ul {
 /***** Stop floating ******/
 .clearfix {zoom: 1}
 .clearfix:after {
-    content: ".";
-    display: block;
-    clear: both;
-    height: 0;
-    visibility: hidden;
+   content: ".";
+   display: block;
+   clear: both;
+   height: 0;
+   visibility: hidden;
 }
